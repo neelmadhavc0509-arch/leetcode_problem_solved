@@ -45,16 +45,16 @@ Output: 1
 
 **Language:** C++  
 **Runtime:** 2 ms (beats 21.87%)  
-**Memory:** 7.9 MB (beats 29.81%)  
-**Submitted:** 2027-01-01T08:46:35.978Z  
+**Memory:** 7.8 MB (beats 67.24%)  
+**Submitted:** 2027-01-01T08:46:43.961Z  
 
 ```cpp
             int mid=(high-low)/2+low;
         while(low<high){
         int high=n;
         int low=1;
-public:
     int firstBadVersion(int n) {
+public:
 class Solution {
 
 // bool isBadVersion(int version);
