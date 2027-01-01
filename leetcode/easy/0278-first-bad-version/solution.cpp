@@ -2,8 +2,8 @@
         while(low<high){
         int high=n;
         int low=1;
-public:
     int firstBadVersion(int n) {
+public:
 class Solution {
 
 // bool isBadVersion(int version);
