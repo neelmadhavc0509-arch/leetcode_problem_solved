@@ -61,20 +61,38 @@ Thus, the answer is 1.
 
 **Language:** C++  
 **Runtime:** 0 ms  
-**Memory:** 7.5 MB  
-**Submitted:** 2027-01-02T15:06:34.481Z  
+**Memory:** 7.9 MB  
+**Submitted:** 2027-01-02T15:10:34.771Z  
 
 ```cpp
 class Solution {
 public:
+    const long long MOD = 1e9 + 7;
+
+    long long power(long long x, long long y) {
+        long long ans = 1;
+
+        while(y > 0) {
+            if(y % 2 == 1) {
+                ans = (ans * x) % MOD;
+            }
+
+            x = (x * x) % MOD;
+            y = y / 2;
+        }
+
+        return ans;
+    }
+
     int maximumPowerValue(int n) {
-       const int MOD = 1e9 + 7;
-        long long val=INT_MIN;
-        for(int i=0;i<=n;i++){
-            int x=i;
-            int y=n-i;
-            long long ans = pow(x,y)%MOD;
-            val =max(val,ans);
+        long long val = 0;
+
+        for(int i = 0; i <= n; i++) {
+            int x = i;
+            int y = n - i;
+
+            long long ans = power(x, y);
+            val = max(val, ans);
         }
 
         return val%MOD;
