@@ -51,9 +51,9 @@ The total score is `0 + 6 = 6`.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 1 ms (beats 87.50%)  
-**Memory:** 30.9 MB (beats 75.00%)  
-**Submitted:** 2027-01-02T14:48:33.438Z  
+**Runtime:** 2 ms (beats 75.00%)  
+**Memory:** 30.8 MB (beats 75.00%)  
+**Submitted:** 2027-01-02T15:20:04.646Z  
 
 ```cpp
 class Solution {
